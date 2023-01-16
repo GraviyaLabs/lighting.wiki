@@ -1,5 +1,3 @@
-# Product Page
-
 ## Qualities of a product
 Before buying and selling goods, we need to establish and define rules as to what we hope to achieve before knowing what product to sell. This page will be broken into several different qualities that we must establish before picking a product.
 
