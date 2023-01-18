@@ -1,19 +1,31 @@
-Find different suppliers for each category.
+## Find different suppliers for each category.
 
-1. Cinema light (attaches to monitor/tv, looks like a sound bar)
+### 1. Cinema light (attaches to monitor/tv, looks like a sound bar)
 
    https://www.alibaba.com/product-detail/Music-Sync-LED-Bar-Ambient-Light_1600425037407.html
-2. Rope lights, flexible "neon style"
+### 2. Rope lights, flexible "neon style"
 
    https://www.alibaba.com/product-detail/Addressable-12V-RGB-Multi-Colour-High_1600570381516.html?spm=a2700.galleryofferlist.normal_offer.d_title.642941f45FE50D&s=p
-3. Tube lights/wall mounted bar lights
+### 3. Tube lights/wall mounted bar lights
 
    https://www.alibaba.com/product-detail/Rgb-Smart-Glide-Lively-Wall-Lights_1600444124353.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
 
    https://www.alibaba.com/product-detail/Colour-lamp-RGB-smart-Led-tube_1600665399901.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
 
    https://www.alibaba.com/product-detail/Game-Live-Customized-LOGO-6-Bar_11000006385528.html?spm=a2700.7724857.0.0.790135e2OpRma9&s=p
-4. Panel lights (triangle/hexagonal)
-5. Strips
-6. Bulbs
-7. Floor lamps
+### 4. Panel lights (triangle/hexagonal)
+* [Connecting straight panel lights](https://www.alibaba.com/product-detail/RGB-Smart-LED-Wall-Lights-App_1600698830476.html?spm=a2700.galleryofferlist.normal_offer.d_title.846279c1xFhJTw)
+* [Touch activated Hexagonal lights](https://www.alibaba.com/product-detail/Bulk-Blind-Dropshipping-DIY-RGB-Quantum_1600196869933.html?spm=a2700.galleryofferlist.normal_offer.d_title.2ec04ba1rboZ3r)
+* [Triangular Panels](https://www.alibaba.com/product-detail/SENSELED-Smart-addressable-9pcs-triangle-kits_1600147055564.html?spm=a2700.details.0.0.1d473a633i6CEh)
+* [Homecomb Touch and App controlled](https://www.alibaba.com/product-detail/Amazon-DIY-Honeycomb-Decoration-RGB-LED_1600307626511.html?spm=a2700.wholesale.0.0.59635a1cPRQF4L)
+
+### 5. Strips
+* [Bluetooth App controlled strip light](https://www.alibaba.com/product-detail/100ft-30M-RGB-5050-Mood-Magic_1600458825852.html?spm=a2700.galleryofferlist.normal_offer.d_title.644a186249LZ5g&s=p)
+* [Light strip (No light points RGB)](https://www.alibaba.com/product-detail/Commercial-Dream-Full-Color-RGBW-DC12V_1600147122211.html?spm=a2700.galleryofferlist.normal_offer.d_title.644a186249LZ5g)
+* [Light Strip (No light points App controlled)](https://www.alibaba.com/product-detail/High-Power-15W-M-24V-840leds_1600595512898.html?spm=a2700.details.0.0.9a0e4a71zTSmS2)
+* [Warm Strip light](https://www.alibaba.com/product-detail/12V-24V-LED-Strip-320-led_1600629489081.html?spm=a2700.details.0.0.77377370hVmPku)
+### 6. Bulbs
+### 7. Floor lamps
+* [RGB Floor Lamp (Bluetooth controlled)](https://www.alibaba.com/product-detail/Modern-Decoration-Smart-Corner-Light-Remote_1600207866727.html?spm=a2700.details.0.0.a13e1be24fi4m7)
+* [Tube Floor Lamp](https://www.alibaba.com/product-detail/Indoor-Home-Decor-Smart-Corner-Floor_1600571131927.html?spm=a2700.details.0.0.2e352430S4PAyc)
+* [Warm Floor Lamp (No RGB)](https://www.alibaba.com/product-detail/Rebow-Modern-Simple-Luxury-Nordic-Europe_1600134915631.html?spm=a2700.galleryofferlist.normal_offer.d_title.6afd1392Wiq13P)
