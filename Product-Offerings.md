@@ -53,7 +53,7 @@ May not be applicable yet, but future:
 ](https://www.alibaba.com/product-detail/No-Dark-Area-Low-Voltage-DC_1600704202141.html?spm=a2700.galleryofferlist.normal_offer.d_title.69b582afAZcEBU&s=p)
 
 ### 6. Bulbs
-[Variety of different bulbs by Tuya (also mentioned in rope lights)](https://www.alibaba.com/product-detail/OEM-ODM-Foco-Inteligente-Bombilla-Inteligente_1600571532173.html?spm=a2700.galleryofferlist.normal_offer.d_title.58cd65f1hnIOr9&s=p)
+* [Variety of different bulbs by Tuya (also mentioned in rope lights)](https://www.alibaba.com/product-detail/OEM-ODM-Foco-Inteligente-Bombilla-Inteligente_1600571532173.html?spm=a2700.galleryofferlist.normal_offer.d_title.58cd65f1hnIOr9&s=p)
 
 ### 7. Floor lamps
 
