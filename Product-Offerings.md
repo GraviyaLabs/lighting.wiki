@@ -31,8 +31,12 @@
 
 May not be applicable yet, but future:
 * [Warm light that can be embedded in shelves/desks
-](https://www.alibaba.com/product-detail/No-Dark-Area-Low-Voltage-DC_1600704202141.html?spm=a2700.galleryofferlist.normal_offer.d_title.69b582afAZcEBU&s=p)### 6. Bulbs
+](https://www.alibaba.com/product-detail/No-Dark-Area-Low-Voltage-DC_1600704202141.html?spm=a2700.galleryofferlist.normal_offer.d_title.69b582afAZcEBU&s=p)
+### 6. Bulbs
+[Variety of different bulbs by Tuya (also mentioned in rope lights)](https://www.alibaba.com/product-detail/OEM-ODM-Foco-Inteligente-Bombilla-Inteligente_1600571532173.html?spm=a2700.galleryofferlist.normal_offer.d_title.58cd65f1hnIOr9&s=p)
 ### 7. Floor lamps
 * [RGB Floor Lamp (Bluetooth controlled)](https://www.alibaba.com/product-detail/Modern-Decoration-Smart-Corner-Light-Remote_1600207866727.html?spm=a2700.details.0.0.a13e1be24fi4m7)
 * [Tube Floor Lamp](https://www.alibaba.com/product-detail/Indoor-Home-Decor-Smart-Corner-Floor_1600571131927.html?spm=a2700.details.0.0.2e352430S4PAyc)
 * [Warm Floor Lamp (No RGB)](https://www.alibaba.com/product-detail/Rebow-Modern-Simple-Luxury-Nordic-Europe_1600134915631.html?spm=a2700.galleryofferlist.normal_offer.d_title.6afd1392Wiq13P)
+
+Something I found to be really cool is a whole centralized lighting control system. I've been pretty impressed with the brand Tuya as mentioned in some of the products. They also offer a huge line of smart home system products. Take a look at [this](https://www.alibaba.com/product-detail/2022-new-smart-home-220V-wall_1600560432462.html?spm=a2700.galleryofferlist.normal_offer.d_title.6b0c6606QgWknB) for example. Perhaps we can request some samples from them. The possibilities!
