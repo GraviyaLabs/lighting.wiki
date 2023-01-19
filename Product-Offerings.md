@@ -7,7 +7,7 @@
 
 * [Flex rope light](https://www.alibaba.com/product-detail/Addressable-12V-RGB-Multi-Colour-High_1600570381516.html?spm=a2700.galleryofferlist.normal_offer.d_title.642941f45FE50D&s=p)
 * [ARGB rope lights for computer](https://www.alibaba.com/product-detail/Addressable-Rgb-Ws2812-PC-gaming-computer_1600110199817.html?spm=a2700.details.0.0.70167ac3o9oZph)
-* [Music syncing rope lights](https://www.aliexpress.com/item/1005004954335209.html?spm=a2g0o.productlist.main.47.2efa6609wceuTo&algo_pvid=9a560718-5dde-4b4c-9199-5fba62f6c788&algo_exp_id=9a560718-5dde-4b4c-9199-5fba62f6c788-23&pdp_ext_f=%7B%22sku_id%22%3A%2212000031140979517%22%7D&pdp_npi=2%40dis%21CAD%2133.96%2114.59%21%21%21%21%21%40211bf0a916740917499401123d0750%2112000031140979517%21sea&curPageLogUid=bBJ2afA9GQHj)
+* [Music syncing rope lights](https://www.alibaba.com/product-detail/Rgbic-Smart-Led-Neon-Rope-Lighting_1600719623835.html?spm=a2700.galleryofferlist.normal_offer.d_title.51df7841ihkQ1H)
 * [Rope Light Same as others but may be better quality](https://www.aliexpress.com/item/1005004981035744.html?spm=a2g0o.productlist.main.73.122c7c04rXfg9m&algo_pvid=d9a55443-49ce-47da-8e7e-14b1b7d6c4a6&algo_exp_id=d9a55443-49ce-47da-8e7e-14b1b7d6c4a6-36&pdp_ext_f=%7B%22sku_id%22%3A%2212000031228839098%22%7D&pdp_npi=2%40dis%21CAD%2169.76%2133.49%21%21%21%21%21%40212243c016740949358257477d06bf%2112000031228839098%21sea&curPageLogUid=1LjbGSf580IC)
 
 ### 3. Tube lights/wall mounted bar lights
