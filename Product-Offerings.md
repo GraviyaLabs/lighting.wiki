@@ -28,7 +28,10 @@
 * [Light strip (No light points RGB)](https://www.alibaba.com/product-detail/Commercial-Dream-Full-Color-RGBW-DC12V_1600147122211.html?spm=a2700.galleryofferlist.normal_offer.d_title.644a186249LZ5g)
 * [Light Strip (No light points App controlled)](https://www.alibaba.com/product-detail/High-Power-15W-M-24V-840leds_1600595512898.html?spm=a2700.details.0.0.9a0e4a71zTSmS2)
 * [Warm Strip light](https://www.alibaba.com/product-detail/12V-24V-LED-Strip-320-led_1600629489081.html?spm=a2700.details.0.0.77377370hVmPku)
-### 6. Bulbs
+
+May not be applicable yet, but future:
+* [Warm light that can be embedded in shelves/desks
+](https://www.alibaba.com/product-detail/No-Dark-Area-Low-Voltage-DC_1600704202141.html?spm=a2700.galleryofferlist.normal_offer.d_title.69b582afAZcEBU&s=p)### 6. Bulbs
 ### 7. Floor lamps
 * [RGB Floor Lamp (Bluetooth controlled)](https://www.alibaba.com/product-detail/Modern-Decoration-Smart-Corner-Light-Remote_1600207866727.html?spm=a2700.details.0.0.a13e1be24fi4m7)
 * [Tube Floor Lamp](https://www.alibaba.com/product-detail/Indoor-Home-Decor-Smart-Corner-Floor_1600571131927.html?spm=a2700.details.0.0.2e352430S4PAyc)
