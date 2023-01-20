@@ -19,19 +19,19 @@
 
 * [Music syncing rope lights](https://www.alibaba.com/product-detail/Rgbic-Smart-Led-Neon-Rope-Lighting_1600719623835.html?spm=a2700.galleryofferlist.normal_offer.d_title.51df7841ihkQ1H)
 
-* [Rope Light Same as others but may be better quality brand by Tuya](https://www.alibaba.com/product-detail/Amazon-Hot-Sale-Alexa-Google-Tuya_1600586841032.html?spm=a2700.wholesale.0.0.684b5a40r0hdV0)
+* **Ilya ->** [Rope Light Same as others but may be better quality brand by Tuya](https://www.alibaba.com/product-detail/Amazon-Hot-Sale-Alexa-Google-Tuya_1600586841032.html?spm=a2700.wholesale.0.0.684b5a40r0hdV0)
 
 ### 3. Tube lights/wall mounted bar lights
 
    https://www.alibaba.com/product-detail/Rgb-Smart-Glide-Lively-Wall-Lights_1600444124353.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
 
-   https://www.alibaba.com/product-detail/Colour-lamp-RGB-smart-Led-tube_1600665399901.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
+**Ilya ->**   https://www.alibaba.com/product-detail/Colour-lamp-RGB-smart-Led-tube_1600665399901.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
 
    https://www.alibaba.com/product-detail/Game-Live-Customized-LOGO-6-Bar_11000006385528.html?spm=a2700.7724857.0.0.790135e2OpRma9&s=p
 ### 4. Panel lights (triangle/hexagonal)
 * [Connecting straight panel lights](https://www.alibaba.com/product-detail/RGB-Smart-LED-Wall-Lights-App_1600698830476.html?spm=a2700.galleryofferlist.normal_offer.d_title.846279c1xFhJTw)
 
-* [Touch activated Hexagonal lights](https://www.alibaba.com/product-detail/Bulk-Blind-Dropshipping-DIY-RGB-Quantum_1600196869933.html?spm=a2700.galleryofferlist.normal_offer.d_title.2ec04ba1rboZ3r)
+* **Ilya ->** (although I like everything in this category)  [Touch activated Hexagonal lights](https://www.alibaba.com/product-detail/Bulk-Blind-Dropshipping-DIY-RGB-Quantum_1600196869933.html?spm=a2700.galleryofferlist.normal_offer.d_title.2ec04ba1rboZ3r)    
 
 * [Triangular Panels](https://www.alibaba.com/product-detail/SENSELED-Smart-addressable-9pcs-triangle-kits_1600147055564.html?spm=a2700.details.0.0.1d473a633i6CEh)
 
