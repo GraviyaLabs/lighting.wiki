@@ -5,6 +5,8 @@
    https://www.alibaba.com/product-detail/Music-Sync-LED-Bar-Ambient-Light_1600425037407.html
 * [Light bar that can be synced with tv or app](https://www.alibaba.com/product-detail/2PCS-Flow-Light-Bar-BT-APP_1600334684955.html?spm=a2700.wholesale.0.0.17f130d25rj6bG)
 
+* [Color Changing ambient strips for monitors](https://www.alibaba.com/product-detail/Color-Changing-Computer-Screen-Sync-Box_1600616234762.html?spm=a2700.wholesale.0.0.100e19b1yTPP7E)
+
 * [T.V ambient light (Expensive, but seriously blown away by response and accuracy of colors)](https://www.alibaba.com/product-detail/Smart-Ambient-TV-Led-Backlight-For_1600479128576.html?spm=a2700.galleryofferlist.0.0.5d132cdbMqbEkS)
 
 * [T.V ambient light (Much cheaper than the above, quality isn't as good though)](https://www.alibaba.com/product-detail/New-Ambient-TV-LED-Backlights-for_1600616398439.html?spm=a2700.wholesale.0.0.6dde6d17vOlmTs)
@@ -42,8 +44,6 @@
 * [Light strip (No light points RGB)](https://www.alibaba.com/product-detail/Commercial-Dream-Full-Color-RGBW-DC12V_1600147122211.html?spm=a2700.galleryofferlist.normal_offer.d_title.644a186249LZ5g)
 
 * [Light Strip (No light points App controlled)](https://www.alibaba.com/product-detail/High-Power-15W-M-24V-840leds_1600595512898.html?spm=a2700.details.0.0.9a0e4a71zTSmS2)
-
-* [Color Changing ambient strips for monitors](https://www.alibaba.com/product-detail/Color-Changing-Computer-Screen-Sync-Box_1600616234762.html?spm=a2700.wholesale.0.0.100e19b1yTPP7E)
 
 * [Warm Strip light](https://www.alibaba.com/product-detail/12V-24V-LED-Strip-320-led_1600629489081.html?spm=a2700.details.0.0.77377370hVmPku)
 
