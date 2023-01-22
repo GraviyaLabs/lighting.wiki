@@ -14,7 +14,7 @@ Unfortunately no samples and min order of $2100 USD.
 ![image](https://user-images.githubusercontent.com/31995300/213909084-e5eeb6fc-ebca-41e2-a138-2bcf4d9e338c.png)
 Idk if this is supposed to be using the "1080p" camera but this is very off of what is on the screen.
 
-* [Tuya App Music Sync Screen Smart Strip Light Works with Alexa & Google Assistant RGBIC Envisual TV LED Backlights With Camera] (https://www.alibaba.com/product-detail/Tuya-App-Music-Sync-Screen-Smart_1600618198920.html?spm=a2700.wholesale.0.0.70d64eeeGSR1G3)
+* [Tuya App Music Sync Screen Smart Strip Light Works with Alexa & Google Assistant RGBIC Envisual TV LED Backlights With Camera](https://www.alibaba.com/product-detail/Tuya-App-Music-Sync-Screen-Smart_1600618198920.html?spm=a2700.wholesale.0.0.70d64eeeGSR1G3)
 
 ### 2. Rope lights, flexible "neon style"
 
