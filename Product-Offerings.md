@@ -18,6 +18,9 @@ Idk if this is supposed to be using the "1080p" camera but this is very off of w
 
 * [New Ambient TV LED Backlights for 55-65 Inch TVs Camera Screen Sync RGBIC LED Strip Lights Kit Works with Alexa&Google Assistant](https://www.alibaba.com/product-detail/New-Ambient-TV-LED-Backlights-for_1600616398439.html?spm=a2700.wholesale.0.0.6dde6d17vOlmTs)
 
+* [Ambient TV Backlight LED Sycn Box Led Strip Lights For HDMI Devices USB RGB Tape Screen Color Sync Led Light Kit](https://www.alibaba.com/product-detail/Ambient-TV-Backlight-LED-Sycn-Box_1600587674516.html?spm=a2700.galleryofferlist.normal_offer.d_title.23c33824FPPwmq)
+**Has samples**
+
 ### 2. Rope lights, flexible "neon style"
 
 * [Flex rope light](https://www.alibaba.com/product-detail/Addressable-12V-RGB-Multi-Colour-High_1600570381516.html?spm=a2700.galleryofferlist.normal_offer.d_title.642941f45FE50D&s=p)
