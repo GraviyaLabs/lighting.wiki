@@ -35,7 +35,7 @@ Idk if this is supposed to be using the "1080p" camera but this is very off of w
 
    https://www.alibaba.com/product-detail/Rgb-Smart-Glide-Lively-Wall-Lights_1600444124353.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
 
-**Ilya ->**   https://www.alibaba.com/product-detail/Colour-lamp-RGB-smart-Led-tube_1600665399901.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
+**Ilya, Graham ->**   https://www.alibaba.com/product-detail/Colour-lamp-RGB-smart-Led-tube_1600665399901.html?spm=a2700.galleryofferlist.normal_offer.d_title.6942162czjRHnQ
 
    https://www.alibaba.com/product-detail/Game-Live-Customized-LOGO-6-Bar_11000006385528.html?spm=a2700.7724857.0.0.790135e2OpRma9&s=p
 ### 4. Panel lights (triangle/hexagonal)
