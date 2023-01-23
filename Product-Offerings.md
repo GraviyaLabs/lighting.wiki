@@ -43,9 +43,9 @@ Idk if this is supposed to be using the "1080p" camera but this is very off of w
 
 * **Ilya ->** (although I like everything in this category)  [Touch activated Hexagonal lights](https://www.alibaba.com/product-detail/Bulk-Blind-Dropshipping-DIY-RGB-Quantum_1600196869933.html?spm=a2700.galleryofferlist.normal_offer.d_title.2ec04ba1rboZ3r)    
 
-* [Triangular Panels](https://www.alibaba.com/product-detail/SENSELED-Smart-addressable-9pcs-triangle-kits_1600147055564.html?spm=a2700.details.0.0.1d473a633i6CEh)
+* **Graham ->** [Triangular Panels](https://www.alibaba.com/product-detail/SENSELED-Smart-addressable-9pcs-triangle-kits_1600147055564.html?spm=a2700.details.0.0.1d473a633i6CEh)
 
-* [Homecomb Touch and App controlled](https://www.alibaba.com/product-detail/Amazon-DIY-Honeycomb-Decoration-RGB-LED_1600307626511.html?spm=a2700.wholesale.0.0.59635a1cPRQF4L)
+* **Graham ->** [Homecomb Touch and App controlled](https://www.alibaba.com/product-detail/Amazon-DIY-Honeycomb-Decoration-RGB-LED_1600307626511.html?spm=a2700.wholesale.0.0.59635a1cPRQF4L)
 
 ### 5. Strips
 
