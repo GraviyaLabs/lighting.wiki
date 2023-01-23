@@ -55,7 +55,7 @@ Idk if this is supposed to be using the "1080p" camera but this is very off of w
 
 * [Light Strip (No light points App controlled)](https://www.alibaba.com/product-detail/High-Power-15W-M-24V-840leds_1600595512898.html?spm=a2700.details.0.0.9a0e4a71zTSmS2)
 
-* [Warm Strip light](https://www.alibaba.com/product-detail/12V-24V-LED-Strip-320-led_1600629489081.html?spm=a2700.details.0.0.77377370hVmPku)
+* **Graham ->** [Warm Strip light](https://www.alibaba.com/product-detail/12V-24V-LED-Strip-320-led_1600629489081.html?spm=a2700.details.0.0.77377370hVmPku)
 
 May not be applicable yet, but future:
 
